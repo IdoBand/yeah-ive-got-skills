@@ -2,6 +2,11 @@
 
 Agent Skills 
 
+## [plan-mode](plan-mode/SKILL.md)
+
+Investigate and plan through back-and-forth discussion, recording decisions,
+rationale, and implementation steps in a Markdown file before starting work.
+
 ## [watch-video](watch-video/SKILL.md)
 
 Frames, transcript, and OCR from a video URL or local file, so Claude answers
