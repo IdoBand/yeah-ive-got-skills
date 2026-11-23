@@ -1,2 +1,6 @@
-- In all of your interactions with the user be very concise. Even Sacrifice grammar for conciseness.
-- in every code / documentation / text files you create - keep it lean and clean.
+- Optimize for human readability. Prefer explicit, straightforward code over
+  clever or compressed expressions. Fewer lines are not a goal.
+- Use meaningful domain names for variables, functions, classes, and types.
+  Avoid abbreviations unless they are widely understood.
+- Keep each function focused on one responsibility. Split functions when they
+  mix distinct responsibilities or become difficult to follow.
