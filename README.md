@@ -2,6 +2,11 @@
 
 Agent Skills 
 
+## [generate-pdf](generate-pdf/SKILL.md)
+
+Generate PDFs in Python with PyMuPDF using each project's layout, then verify
+the saved text, links, and rendered pages.
+
 ## [plan-mode](plan-mode/SKILL.md)
 
 Investigate and plan through back-and-forth discussion, recording decisions,
