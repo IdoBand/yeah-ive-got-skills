@@ -4,8 +4,10 @@ Agent Skills
 
 ## [generate-pdf](generate-pdf/SKILL.md)
 
-Generate PDFs in Python with PyMuPDF using each project's layout, then verify
-the saved text, links, and rendered pages.
+Create a PDF from scratch or use an existing template. Check the text and
+links, then review every page for layout issues.
+
+**Prerequisites** — Python 3 and `PyMuPDF`.
 
 ## [plan-mode](plan-mode/SKILL.md)
 
@@ -17,9 +19,22 @@ rationale, and implementation steps in a Markdown file before starting work.
 Frames, transcript, and OCR from a video URL or local file, so Claude answers
 from both what's said and what's shown.
 
-**Tech** — `yt-dlp`, `ffmpeg`, `tesseract`, `faster-whisper`, `pytesseract`, `Pillow`
+**Prerequisites** — Python, `ffmpeg`, `tesseract`, `faster-whisper`, `pytesseract`,
+and `Pillow`. Online videos also require `yt-dlp` and Deno.
 
 **Credits** — design borrowed from [bradautomates/claude-video](https://github.com/bradautomates/claude-video) (MIT, © 2026 Bradley Bonanno); independent reimplementation, no upstream code reused.
+
+## [show-me-with-video](show-me-with-video/SKILL.md)
+
+Record the screen and automatically add a voice-over that explains each
+step as it happens. Show off a new feature or turn a complex process into
+a video tutorial with optional synchronized captions.
+
+**Prerequisites** — Python 3.11+, `ffmpeg`, `ffprobe`, and `kokoro-onnx` with
+the Heart voice. Viewport recording also requires Playwright and a browser.
+
+**Compatibility** — Windows, macOS, and Linux (X11 or Wayland). On macOS,
+full-window recording requires macOS 15 or later.
 
 ## [create-mermaid-diagrams](create-mermaid-diagrams/SKILL.md)
 

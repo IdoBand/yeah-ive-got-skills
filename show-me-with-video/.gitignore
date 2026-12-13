@@ -1,0 +1,13 @@
+/.voice/
+/.venv/
+/packages/
+/bin/
+*.bin
+*.onnx
+*.exe
+*.dll
+*.whl
+*.webm
+*.mp4
+*.mkv
+*.wav
