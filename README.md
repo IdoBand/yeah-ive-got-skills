@@ -2,6 +2,10 @@
 
 Agent Skills 
 
+## [yeah-ive-got-skills](yeah-ive-got-skills/SKILL.md)
+
+A skill that helps coding agents discover and use the other skills in this repository.
+
 ## [generate-pdf](generate-pdf/SKILL.md)
 
 Create a PDF from scratch or use an existing template. Check the text and
